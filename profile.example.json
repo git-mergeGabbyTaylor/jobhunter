@@ -1,0 +1,36 @@
+{
+  "full_name": "Your Name",
+  "email": "you@example.com",
+  "phone": "555-555-5555",
+  "location": "City, State ZIP",
+  "linkedin_url": "",
+  "portfolio_url": "",
+  "github_url": "",
+  "search": {
+    "target_titles": [
+      "Salesforce Administrator",
+      "Business Systems Architect",
+      "AI Enablement"
+    ],
+    "keywords": [
+      "Salesforce",
+      "CPQ",
+      "Quote-to-Cash",
+      "RevOps",
+      "AI Governance",
+      "AI Enablement",
+      "Business Systems"
+    ],
+    "remote_only": true,
+    "locations": ["Remote", "Los Angeles, CA"],
+    "min_match_percent": 70,
+    "boards": ["greenhouse", "lever", "ashby", "builtin"]
+  },
+  "application_defaults": {
+    "work_authorized_us": null,
+    "requires_sponsorship": null,
+    "desired_salary": "",
+    "start_date": "",
+    "willing_to_relocate": false
+  }
+}
